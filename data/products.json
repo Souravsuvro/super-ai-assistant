@@ -1,0 +1,58 @@
+[
+  {
+    "id": "friends-cars-airport",
+    "name": "Friends Cars Ltd — Airport Transfer",
+    "category": "taxi-transport",
+    "description": "Professional, reliable airport transfer service covering Gatwick, Heathrow, Stansted, and London City airports from South London, Crawley, and East Grinstead areas.",
+    "features": [
+      "24/7 availability including early morning and late night",
+      "Fixed price guarantee — no hidden charges",
+      "Professional, DBS-checked drivers",
+      "Meet & greet service with name board",
+      "Free flight monitoring and waiting time",
+      "Executive and standard vehicles",
+      "Online booking via website and WhatsApp"
+    ],
+    "target_audience": "Business travellers, families, commuters in South London and Crawley area",
+    "price": "From £35 to Gatwick | From £65 to Heathrow",
+    "cta": "Book Now via WhatsApp or website",
+    "tags": ["airport transfer", "taxi", "Gatwick", "Heathrow", "South London", "Crawley", "East Grinstead", "fixed price"]
+  },
+  {
+    "id": "crystal-cars-private-hire",
+    "name": "Crystal Cars — Private Hire & Long Distance",
+    "category": "taxi-transport",
+    "description": "Premium private hire service for business meetings, events, and long-distance travel. Covering Lingfield, East Grinstead, Crawley, and all of Surrey/Sussex.",
+    "features": [
+      "Business account management",
+      "Long-distance UK travel",
+      "Corporate booking system",
+      "Clean, modern executive fleet",
+      "On-time guarantee",
+      "Multiple payment options"
+    ],
+    "target_audience": "Corporate clients, executives, event attendees in Surrey and Sussex",
+    "price": "Competitive rates — contact for quote",
+    "cta": "Get Instant Quote",
+    "tags": ["private hire", "corporate", "long distance", "Surrey", "Sussex", "Lingfield", "East Grinstead"]
+  },
+  {
+    "id": "super-ai-assistant-saas",
+    "name": "Super AI Assistant — SaaS Platform",
+    "category": "software-ai",
+    "description": "All-in-one AI platform for businesses: marketing campaigns, CRM, website building, coding, research, and automation — all from one dashboard.",
+    "features": [
+      "6-agent marketing campaign engine",
+      "Cross-platform content generation (Facebook, Instagram, LinkedIn, WhatsApp)",
+      "SEO blog writing with schema markup",
+      "Cost-optimised tiered LLM routing (84% cheaper than competitors)",
+      "Human-in-the-loop review system",
+      "ChromaDB RAG memory",
+      "FastAPI backend + Streamlit dashboard"
+    ],
+    "target_audience": "Digital marketing agencies, solo consultants, SMBs needing AI automation",
+    "price": "From £29/month (Solo) | £79/month (Pro) | £199/month (Business)",
+    "cta": "Start Free Trial",
+    "tags": ["AI", "marketing automation", "content generation", "SaaS", "LangGraph", "multi-agent"]
+  }
+]
